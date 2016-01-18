@@ -14,6 +14,12 @@ Not necessarily in order:
 
  - Test audio?
 
+ - What kind of stuff can the AVP do?
+
  - Arch PKGBUILD
 
  - Arch rootfs
+
+Probably too difficult for me:
+
+ - CPU frequency scaling (DVFS / devfreq) support for Tegra seems to currently not be supported in mainline. (It's present in Ouya's kernel / Linux4Tegra.)
